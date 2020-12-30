@@ -19,7 +19,7 @@ The ITL revision being used, must be `1`.
 - **encoding** (required)<br>
 Defines the text encoding used by the file. At the moment, the only option is `iso-8859-1`.
 - **definition**<br>
-Tells the core server to apply a definition list (see /link to def spec here/) to the current file. Definition lists convert human-readable values to subsystem specific internal id's. The associated value should be the relative path to a .def file, and must be terminated by `.def`.
+Tells the core server to apply a definition list ([[The .def Specification]]) to the current file. Definition lists convert human-readable values to subsystem specific internal id's. The associated value should be the relative path to a .def file, and must be terminated by `.def`.
 
 An basic ITL header might look like this:
 ```
