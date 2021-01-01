@@ -27,7 +27,7 @@ Defines the text encoding used by the file. At the moment, the only option is `i
 
 Implementations may also define additional options.
 
-An basic NSS header might look like this:
+A basic NSS header might look like this:
 ```
 {
     type:"example"
