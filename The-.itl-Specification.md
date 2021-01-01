@@ -1,3 +1,5 @@
+(In progress)
+
 .itl (Item Translation List) files are used by the core server to create mappings between objects in different subsystems. The format uses ISO 8859-1 encoding, and is organized into sections. ITL files also contain a small, human-readable header that describes the file. Leading spaces and empty lines will be ignored when parsing.
 
 Header
