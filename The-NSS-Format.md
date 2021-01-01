@@ -19,7 +19,9 @@ The opening/closing brackets must be on their own lines, and values must be cont
 
 Required name/value pairs are:
 - **type**<br>
-The NSS implementation the file uses. This is defined by each implementation individually. Examples could be `itl` or `def`.
+The NSS implementation the file uses. This is defined by each implementation individually.
+- **version**<br>
+The implementation revision being used.
 - **encoding**<br>
 Defines the text encoding used by the file. At the moment, the only option is `iso-8859-1`.
 
@@ -29,6 +31,7 @@ An basic NSS header might look like this:
 ```
 {
     type:"itl"
+    version:"1"
     encoding:"iso-8859-1"
 }
 ```
