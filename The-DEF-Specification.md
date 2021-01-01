@@ -8,7 +8,7 @@ DEF does not define any extension pairs to the NSS header.
 
 The DEF `type` is `def`, and the only available `version` is `1`.
 
-An basic DEF header might look like this:
+A basic DEF header might look like this:
 ```
 {
     type:"def"
@@ -33,7 +33,7 @@ An example .map section might look like this:
 
 Example
 ---
-An complete .def file might look something like this:
+A complete .def file might look something like this:
 ```
 {
     type:"def"
