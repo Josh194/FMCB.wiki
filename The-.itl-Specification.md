@@ -17,7 +17,7 @@ The opening/closing brackets must be on their own lines, and anything after a `:
 
 Available name/value pairs are:
 - **version** (required)<br>
-The ITL revision being used, must be `1`.
+The ITL revision being used, must be `itl-1`.
 - **encoding** (required)<br>
 Defines the text encoding used by the file. At the moment, the only option is `iso-8859-1`.
 - **definition**<br>
