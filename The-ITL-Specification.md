@@ -29,7 +29,7 @@ The ITL specification defines a single available section:
 Indicates that the section defines translations between the two subsystems identified in the declaration. Translations are in the form of `<name> <name>`, and must use the same order that the subsystem id's were listed in, though translations go in both directions. The core server will search for each name in all linked definition lists; if found, it will instead use the id provided by the file, otherwise, the name will be assumed to be internal.<br><br>
 An example .map section might look like this:
 ```
-.map mc fac
+.map "mc" "fac"
     minecraft:stone 13
     minecraft:cobblestone 14
 
@@ -49,13 +49,13 @@ An complete .itl file might look something like this:
     definition:"mcmods/mekanism.def"
 }
 
-.map mc fac
+.map "mc" "fac"
     minecraft:stone 13
     minecraft:cobblestone 14
 
     minecraft:dirt 37
 
-.map fac civ
+.map "fac" "civ"
     23 iron
     26 copper
     # Need to finish metal translations
