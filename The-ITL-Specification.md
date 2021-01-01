@@ -6,7 +6,7 @@ Header
 ---
 ITL defines a single extension pair to the NSS header:
 - **definition**<br>
-Tells the core server to apply a definition list ([[The .def Specification]]) to the current file. Definition lists convert human-readable values to subsystem specific internal id's. The associated value should be the relative path to a .def file, and must be terminated by `.def`.
+Tells the core server to apply a definition list ([[The DEF Specification]]) to the current file. Definition lists convert human-readable values to subsystem specific internal id's. The associated value should be the relative path to a .def file, and must be terminated by `.def`.
 
 The ITL `type` is `itl`, and the only available `version` is `1`.
 
