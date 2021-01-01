@@ -47,8 +47,8 @@ An complete .def file might look something like this:
 
     42 dirt
 
-.map "fac"
-    23 iron
-    26 copper
-    45 food
+.map "civ"
+    s:irn iron
+    s:cppr copper
+    r:fd food
 ```
