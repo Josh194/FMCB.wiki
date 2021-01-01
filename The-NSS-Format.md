@@ -30,7 +30,7 @@ Implementations may also define additional options.
 An basic NSS header might look like this:
 ```
 {
-    type:"itl"
+    type:"example"
     version:"1"
     encoding:"iso-8859-1"
 }
@@ -38,11 +38,11 @@ An basic NSS header might look like this:
 
 Sections
 ---
-Sections are declared via a leading period, and provide information about the lines scoped to them. Sections scopes begin with their declaration, and end when a new section is declared. All text directly after the leading period up to the first space is considered to be the section name, and everything after the first space is considered to be a space separated list of arguments for that section. What section names are available, and what arguments they take is completely up to the implementation being used; NSS does not define any by itself.
+Sections are declared via a leading period, and provide information about the lines scoped to them. Sections scopes begin with their declaration, and end when a new section is declared. All text directly after the leading period up to the first space is considered to be the section name, and everything after the first space is considered to be a space separated list of quoted arguments for that section. What section names are available, and what arguments they take is completely up to the implementation being used; NSS does not define any by itself.
 
 An example section might look like this:
 ```
-.name arg1 arg2
+.name "arg1" "arg2"
     DATA
     DATA
     ...
@@ -63,21 +63,21 @@ Example
 An complete file using NSS might look something like this:
 ```
 {
-    type:"itl"
+    type:"example"
     version:"2"
     encoding:"iso-8859-1"
 }
 
-.map mc fac
-    minecraft:stone 13
-    minecraft:cobblestone 14
+.sec "a" "b"
+    DATA
+    DATA DATA
 
-    minecraft:dirt 37
+    DATA
 
-.map fac civ
-    23 iron
-    26 copper
+.sec "b" "c"
+    DATA DATA DATA
+    DATA
     # Need to finish metal translations
 
-    45 food
+    DATA
 ```
