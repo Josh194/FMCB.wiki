@@ -10,7 +10,7 @@ Tells the core server to apply a definition list ([[The DEF Specification]]) to 
 
 The ITL `type` is `itl`, and the only available `version` is `1`.
 
-An basic ITL header might look like this:
+A basic ITL header might look like this:
 ```
 {
     type:"itl"
@@ -38,7 +38,7 @@ An example .map section might look like this:
 
 Example
 ---
-An complete .itl file might look something like this:
+A complete .itl file might look something like this:
 ```
 {
     type:"itl"
