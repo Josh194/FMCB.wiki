@@ -60,7 +60,7 @@ An example comment might look like this:
 
 Example
 ---
-An complete file using NSS might look something like this:
+A complete file using NSS might look something like this:
 ```
 {
     type:"example"
