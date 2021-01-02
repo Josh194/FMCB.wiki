@@ -68,16 +68,16 @@ A complete file using NSS might look something like this:
     encoding:"iso-8859-1"
 }
 
-.sec "a" "b"
+.secA "a" "b"
     DATA
     DATA DATA
 
     DATA
 
-.sec "b" "c"
+.secB "b" "c"
     DATA DATA DATA
     DATA
-    # Need to finish metal translations
+    # Comment
 
     DATA
 ```
