@@ -6,7 +6,7 @@ _**Note:** Throughout this page, 'client' is used as a substitute for 'subsystem
 
 Registration
 ---
-The first step in the communication flow is registration: Clients must identify themselves, and in return (if authorized), will be given a permanent communication channel and computational resources server-side.
+The first step in the communication flow is registration: clients must identify themselves, and in return (if authorized), will be given a permanent communication channel and computational resources server-side.
 
 After the server completes startup, a win32 pipe is opened under the name `FMBCRegister`; this can be connected to locally or remotely (future release). To register themselves with the server, clients should connect to the pipe using `CallNamedPipeA` from the win32 api and follow the protocol described below. If the pipe is not available, clients should wait until it is.
 
